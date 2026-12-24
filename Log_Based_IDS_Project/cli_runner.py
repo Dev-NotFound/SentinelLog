@@ -2,7 +2,6 @@
 cli_runner.py
 -------------
 Command-Line Interface (CLI) runner for SentinelLog IDS.
-Allows running log analysis directly in the terminal if desired during viva/testing.
 """
 
 import os
