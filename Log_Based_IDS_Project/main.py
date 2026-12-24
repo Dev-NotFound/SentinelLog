@@ -1,9 +1,7 @@
 """
 main.py
--------
 SentinelLog - Log-Based Intrusion Detection System 
 """
-
 import csv
 import os
 import tkinter as tk
