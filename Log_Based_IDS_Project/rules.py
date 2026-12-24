@@ -1,8 +1,7 @@
 """
 rules.py
 --------
-Defines signature patterns and threshold rules for the Log-Based Intrusion Detection System (LIDS).
-Designed to be clear, readable, and easy to explain during a college project viva.
+Defines signature patterns and threshold rules for the Log-Based Intrusion Detection System (LIDS)
 """
 
 import re
